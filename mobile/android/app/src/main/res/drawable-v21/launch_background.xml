@@ -2,7 +2,7 @@
 <!-- JobHub AI Brand Launch Splash Screen -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
-        <color android:color="#0A0A0A" />
+        <color android:color="#050505" />
     </item>
     <item>
         <bitmap
